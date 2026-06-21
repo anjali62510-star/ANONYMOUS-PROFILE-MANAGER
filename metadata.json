@@ -1,0 +1,6 @@
+{
+  "name": "Anonymous Profile Manager",
+  "description": "Full-stack application allowing users to manage a custom profile seamlessly with background-generated anonymous UUIDs and zero signup flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,46 @@
+{
+  "devices": [
+    {
+      "device_id": "7f9e8873-3e67-4e2b-b34b-a56f3896da61",
+      "created_at": "2026-06-14T03:47:31.118Z"
+    },
+    {
+      "device_id": "1de64a0d-4336-4719-8341-06fed8a9a721",
+      "created_at": "2026-06-14T03:47:31.170Z"
+    },
+    {
+      "device_id": "cf2743aa-5848-47e3-a4e1-b3944d09fedd",
+      "created_at": "2026-06-14T03:47:57.921Z"
+    },
+    {
+      "device_id": "2eb72989-af4b-4e08-9356-0070f31e0ff0",
+      "created_at": "2026-06-14T03:47:57.980Z"
+    }
+  ],
+  "profiles": [
+    {
+      "profile_id": "0aa1d92a-194a-4a53-96ce-b04dfcc5a4b9",
+      "device_id": "2eb72989-af4b-4e08-9356-0070f31e0ff0",
+      "name": "Rahul",
+      "age": 20,
+      "email": "rahul2005@gmail.com",
+      "phone": "9127353777",
+      "address": "bhopal madhya pradesh",
+      "bio": "data analyst",
+      "created_at": "2026-06-14T03:54:52.865Z",
+      "updated_at": "2026-06-14T03:54:52.865Z"
+    },
+    {
+      "profile_id": "52724121-a99d-4fb0-b28a-ea7502c422fa",
+      "device_id": "2eb72989-af4b-4e08-9356-0070f31e0ff0",
+      "name": "Ram",
+      "age": 23,
+      "email": "ram2006@gmail.com",
+      "phone": "9145678900",
+      "address": "indore madhya pradesh",
+      "bio": "frontend engineer",
+      "created_at": "2026-06-14T03:56:50.823Z",
+      "updated_at": "2026-06-14T03:56:50.823Z"
+    }
+  ]
+}
